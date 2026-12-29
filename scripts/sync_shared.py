@@ -154,8 +154,8 @@ SOCIALS = [
 PAGES = {
     'index.html': {
         'lang': 'en', 'dir': 'ltr', 'home': '/', 'active': '/', 'page_type': 'ProfilePage', 'switch': '/he/', 'switch_from': 'EN', 'switch_to': 'HE',
-        'title': 'Adir Ben David | Platform & Infrastructure Engineer',
-        'description': 'Platform and infrastructure engineer focused on cloud and Kubernetes platforms, developer and workflow automation, and operational safety and reliability.',
+        'title': 'Adir Ben David | DevOps & Platform Engineer',
+        'description': 'DevOps and platform engineer focused on cloud and Kubernetes platforms, developer and workflow automation, and operational safety and reliability.',
         'slug': '', 'en_href': f'{SITE_URL}/', 'he_href': '/he/', 'x_default': f'{SITE_URL}/', 'locale': 'en_US', 'locale_alt': 'he_IL'
     },
     'work.html': {
@@ -190,8 +190,8 @@ PAGES = {
     },
     'he/index.html': {
         'lang': 'he', 'dir': 'rtl', 'home': '/he/', 'active': '/he/', 'page_type': 'ProfilePage', 'switch': '/', 'switch_from': 'HE', 'switch_to': 'EN',
-        'title': 'אדיר בן דוד | הנדסת פלטפורמה ותשתיות',
-        'description': 'מהנדס פלטפורמה ותשתיות המתמקד בפלטפורמות ענן ו־Kubernetes, אוטומציית פיתוח ותהליכי עבודה, ובטיחות תפעולית ואמינות.',
+        'title': 'אדיר בן דוד | מהנדס DevOps ופלטפורמה',
+        'description': 'מהנדס DevOps ופלטפורמה המתמקד בפלטפורמות ענן ו־Kubernetes, אוטומציית פיתוח ותהליכי עבודה, ובטיחות תפעולית ואמינות.',
         'slug': 'he/', 'en_href': '/', 'he_href': f'{SITE_URL}/he/', 'x_default': '/', 'locale': 'he_IL', 'locale_alt': 'en_US'
     },
     'he/work.html': {
@@ -1037,7 +1037,7 @@ def render_llms_txt() -> str:
     )
     return f"""# Adir Ben David (אדיר בן דוד · adirbd)
 
-> Platform and infrastructure engineer (DevOps Engineer at Check Point Software Technologies, Tel Aviv) who builds systems that make engineering operations safer, more repeatable, and easier to run. Over a decade of experience from Layer 2/3 networking and leading a six-person pre-release validation infrastructure team to cloud platforms, Kubernetes, developer and workflow automation, and operational safety.
+> DevOps and platform engineer (DevOps Engineer at Check Point Software Technologies, Tel Aviv) who builds systems that make engineering operations safer, more repeatable, and easier to run. Over a decade of experience from Layer 2/3 networking and leading a six-person pre-release validation infrastructure team to cloud platforms, Kubernetes, developer and workflow automation, and operational safety.
 
 {PERSON_SCHEMA['description']}
 
@@ -1056,7 +1056,7 @@ Contact email: adirbd@me.com
 
 ## Core Pages
 
-- [Home]({SITE_URL}/): Platform and infrastructure positioning, focus areas (cloud & Kubernetes, developer & workflow automation, operational safety), and interests outside engineering.
+- [Home]({SITE_URL}/): DevOps and platform engineering positioning, focus areas (cloud & Kubernetes, developer & workflow automation, operational safety), and interests outside engineering.
 - [Work & Experience]({SITE_URL}/work.html): Full career timeline (2014–Present), DevOps and platform engineering at Check Point, past infrastructure team leadership, networking at Bezeq, grouped core stack, and certifications.
 - [Personal 3-Site Infrastructure Case Study]({SITE_URL}/homelab.html): Interactive architecture and recovery walkthrough of a personal, family-used environment running across two homes (Tel Aviv & Rehovot) and Oracle Cloud using Proxmox, K3s, OpenTofu, Argo CD, Cloudflare Access/Tunnel, Tailscale, WireGuard, VictoriaMetrics, and Grafana.
 - [Now]({SITE_URL}/now.html): What I am building and exploring right now — AI agents and automation, smart-home engineering with Home Assistant, specialty coffee, and urban transit & public economics.
@@ -1065,7 +1065,7 @@ Contact email: adirbd@me.com
 
 ## Hebrew Pages (עברית)
 
-- [בית — אדיר בן דוד]({SITE_URL}/he/): עמוד הבית בעברית — הנדסת פלטפורמה ותשתיות, תחומי התמקדות, תחבורה, ערים וכלכלה ציבורית.
+- [בית — אדיר בן דוד]({SITE_URL}/he/): עמוד הבית בעברית — מהנדס DevOps ופלטפורמה, תחומי התמקדות, תחבורה, ערים וכלכלה ציבורית.
 - [עבודה וניסיון מקצועי]({SITE_URL}/he/work.html): ניסיון תעסוקתי מלא (2014–היום) בפלטפורמות ענן ו־Kubernetes, אוטומציה, הובלת צוות ורשתות.
 - [תשתית אישית בשלושה אתרים]({SITE_URL}/he/homelab.html): ארכיטקטורה ושחזור מקוד של תשתית ביתית בשני בתים ובענן Oracle Cloud.
 - [עכשיו]({SITE_URL}/he/now.html): פרויקטים עם סוכני AI, בית חכם, קפה ותחבורה.

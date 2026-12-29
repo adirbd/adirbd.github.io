@@ -1,6 +1,6 @@
 # Adir Ben David (אדיר בן דוד · adirbd)
 
-> Platform and infrastructure engineer (DevOps Engineer at Check Point Software Technologies, Tel Aviv) who builds systems that make engineering operations safer, more repeatable, and easier to run. Over a decade of experience from Layer 2/3 networking and leading a six-person pre-release validation infrastructure team to cloud platforms, Kubernetes, developer and workflow automation, and operational safety.
+> DevOps and platform engineer (DevOps Engineer at Check Point Software Technologies, Tel Aviv) who builds systems that make engineering operations safer, more repeatable, and easier to run. Over a decade of experience from Layer 2/3 networking and leading a six-person pre-release validation infrastructure team to cloud platforms, Kubernetes, developer and workflow automation, and operational safety.
 
 Adir Ben David is a DevOps Engineer at Check Point Software Technologies in Tel Aviv, focused on platform and infrastructure engineering—building systems that make engineering operations safer, more repeatable, and easier to run. He builds and operates AWS and Azure infrastructure and Kubernetes platforms as code with Terraform, Terragrunt, Crossplane, Karpenter, Helm, Argo CD, and self-hosted GitHub Actions runners (ARC). He designs internal developer and workflow automation—turning manual access, onboarding, and support processes into auditable, least-privilege workflows using GitHub Actions, OIDC, Jira, and n8n—and hardens Kubernetes services with network policies, traffic visibility, automated checks, and review-gated upgrades. He maintains observability with Grafana, VictoriaMetrics, and OpenTelemetry, participates in on-call and controlled upgrades (including RDS blue/green upgrades), and works within a FedRAMP-compliant environment alongside R&D and Security. He joined Check Point in December 2019; from 2021 to 2024 he led a six-person infrastructure validation team managing pre-release environments mirroring real customer deployments (100+ servers, routers, switches, ESXi hosts, and firewalls). Earlier he was a Tier-2 networking engineer at Bezeq (2017-2019) and a communications network technician in Tikshuv during military service (2014-2017).
 
@@ -19,7 +19,7 @@ Contact email: adirbd@me.com
 
 ## Core Pages
 
-- [Home](https://www.adirbd.com/): Platform and infrastructure positioning, focus areas (cloud & Kubernetes, developer & workflow automation, operational safety), and interests outside engineering.
+- [Home](https://www.adirbd.com/): DevOps and platform engineering positioning, focus areas (cloud & Kubernetes, developer & workflow automation, operational safety), and interests outside engineering.
 - [Work & Experience](https://www.adirbd.com/work.html): Full career timeline (2014–Present), DevOps and platform engineering at Check Point, past infrastructure team leadership, networking at Bezeq, grouped core stack, and certifications.
 - [Personal 3-Site Infrastructure Case Study](https://www.adirbd.com/homelab.html): Interactive architecture and recovery walkthrough of a personal, family-used environment running across two homes (Tel Aviv & Rehovot) and Oracle Cloud using Proxmox, K3s, OpenTofu, Argo CD, Cloudflare Access/Tunnel, Tailscale, WireGuard, VictoriaMetrics, and Grafana.
 - [Now](https://www.adirbd.com/now.html): What I am building and exploring right now — AI agents and automation, smart-home engineering with Home Assistant, specialty coffee, and urban transit & public economics.
@@ -28,7 +28,7 @@ Contact email: adirbd@me.com
 
 ## Hebrew Pages (עברית)
 
-- [בית — אדיר בן דוד](https://www.adirbd.com/he/): עמוד הבית בעברית — הנדסת פלטפורמה ותשתיות, תחומי התמקדות, תחבורה, ערים וכלכלה ציבורית.
+- [בית — אדיר בן דוד](https://www.adirbd.com/he/): עמוד הבית בעברית — מהנדס DevOps ופלטפורמה, תחומי התמקדות, תחבורה, ערים וכלכלה ציבורית.
 - [עבודה וניסיון מקצועי](https://www.adirbd.com/he/work.html): ניסיון תעסוקתי מלא (2014–היום) בפלטפורמות ענן ו־Kubernetes, אוטומציה, הובלת צוות ורשתות.
 - [תשתית אישית בשלושה אתרים](https://www.adirbd.com/he/homelab.html): ארכיטקטורה ושחזור מקוד של תשתית ביתית בשני בתים ובענן Oracle Cloud.
 - [עכשיו](https://www.adirbd.com/he/now.html): פרויקטים עם סוכני AI, בית חכם, קפה ותחבורה.
