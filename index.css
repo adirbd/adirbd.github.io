@@ -470,7 +470,8 @@ main:focus { outline: none; }
 .surface-card .meta,
 .timeline-item .meta,
 .note-card .meta,
-.link-card .meta {
+.link-card .meta,
+.page-intro .meta {
   color: var(--text-soft);
   font-size: 0.92rem;
 }

@@ -185,7 +185,7 @@ PAGES = {
     'connect.html': {
         'lang': 'en', 'dir': 'ltr', 'home': '/', 'active': 'connect.html', 'switch': '/he/connect.html', 'switch_from': 'EN', 'switch_to': 'HE',
         'title': 'Connect | Adir Ben David',
-        'description': 'Reach Adir Ben David on LinkedIn, Instagram, Facebook, X, YouTube, GitHub, Wikipedia, or by email — for collaboration, ideas, or a thoughtful hello.',
+        'description': 'Reach Adir Ben David on LinkedIn, GitHub, email, Instagram, X, YouTube, Facebook, or Wikipedia — for collaboration, ideas, or a thoughtful hello.',
         'slug': 'connect.html', 'en_href': f'{SITE_URL}/connect.html', 'he_href': '/he/connect.html', 'x_default': f'{SITE_URL}/connect.html', 'locale': 'en_US', 'locale_alt': 'he_IL'
     },
     'he/index.html': {
@@ -221,7 +221,7 @@ PAGES = {
     'he/connect.html': {
         'lang': 'he', 'dir': 'rtl', 'home': '/he/', 'active': '/he/connect.html', 'switch': '/connect.html', 'switch_from': 'HE', 'switch_to': 'EN',
         'title': 'בואו נדבר | אדיר בן דוד',
-        'description': 'איך ליצור קשר עם אדיר בן דוד: ב־LinkedIn, Instagram, Facebook, X, YouTube, GitHub, ויקיפדיה או באימייל, לשיתופי פעולה, רעיונות או סתם שלום.',
+        'description': 'איך ליצור קשר עם אדיר בן דוד: ב־LinkedIn, GitHub, אימייל, Instagram, X, YouTube, Facebook או ויקיפדיה, לשיתופי פעולה, רעיונות או סתם שלום.',
         'slug': 'he/connect.html', 'en_href': '/connect.html', 'he_href': f'{SITE_URL}/he/connect.html', 'x_default': f'{SITE_URL}/connect.html', 'locale': 'he_IL', 'locale_alt': 'en_US'
     },
 }
