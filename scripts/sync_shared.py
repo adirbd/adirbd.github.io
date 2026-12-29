@@ -32,7 +32,7 @@ JS_VER = _asset_ver('index.js')
 # commit dates: the sitemap is committed in the same commit whose date it
 # would record, so a derived value can never match what CI regenerates
 # across a midnight boundary (it drifts and fails the sync check).
-LASTMOD = '2026-11-20'
+LASTMOD = '2026-12-29'
 # When the site first went live (first commit) — used as ProfilePage dateCreated.
 SITE_CREATED = '2026-01-03'
 # Applied before first paint so dark-mode visitors never flash light.
@@ -55,30 +55,33 @@ PERSON_SCHEMA = {
     'alternateName': ['Adirbd', 'אדיר בן דוד'],
     'jobTitle': 'DevOps Engineer',
     'description': (
-        'Adir Ben David is a DevOps engineer at Check Point Software Technologies in Tel Aviv. He designs '
-        'and operates cloud infrastructure on AWS and Azure as code with Terraform, Terragrunt, and '
-        'Crossplane, running Kubernetes clusters across staging and production with Karpenter, Helm, Argo CD, and '
-        'self-hosted GitHub Actions runners (ARC). He builds CI/CD pipelines, artifact flows (JFrog), and secret/identity '
-        'management as code with AWS Secrets Manager, IAM, and OIDC, maintains observability with Grafana, VictoriaMetrics, '
-        'and OpenTelemetry, participates in production on-call and zero-downtime operations (including RDS blue/green upgrades), '
-        'uses AI agents with plan-and-review workflows to accelerate infrastructure changes and diagnostics, and operates and maintains '
-        'infrastructure in a FedRAMP-compliant environment in partnership with R&D and Security. He joined Check Point in December 2019; '
-        'before DevOps he led a six-person team that built and operated complex on-prem environments (servers, '
-        'networking, firewalls, and ESXi virtualization) from 2021 to 2024. Earlier he was a Tier-2 networking '
-        'engineer at Bezeq (2017-2019) working with multi-vendor Layer 2/3 networks, routers, and switches, and a '
-        'communications network technician in the Communications and Computers Corps (Tikshuv) during military '
-        'service (2014-2017). Having worked in both on-prem data centers and the cloud shapes how he approaches systems.'
+        'Adir Ben David is a DevOps Engineer at Check Point Software Technologies in Tel Aviv, '
+        'focused on platform and infrastructure engineering—building systems that make engineering '
+        'operations safer, more repeatable, and easier to run. He builds and operates AWS and Azure '
+        'infrastructure and Kubernetes platforms as code with Terraform, Terragrunt, Crossplane, Karpenter, '
+        'Helm, Argo CD, and self-hosted GitHub Actions runners (ARC). He designs internal developer and '
+        'workflow automation—turning manual access, onboarding, and support processes into auditable, '
+        'least-privilege workflows using GitHub Actions, OIDC, Jira, and n8n—and hardens Kubernetes '
+        'services with network policies, traffic visibility, automated checks, and review-gated upgrades. '
+        'He maintains observability with Grafana, VictoriaMetrics, and OpenTelemetry, participates in '
+        'on-call and controlled upgrades (including RDS blue/green upgrades), and works within a '
+        'FedRAMP-compliant environment alongside R&D and Security. He joined Check Point in December 2019; '
+        'from 2021 to 2024 he led a six-person infrastructure validation team managing pre-release '
+        'environments mirroring real customer deployments (100+ servers, routers, switches, ESXi hosts, '
+        'and firewalls). Earlier he was a Tier-2 networking engineer at Bezeq (2017-2019) and a '
+        'communications network technician in Tikshuv during military service (2014-2017).'
     ),
     'worksFor': {'@type': 'Organization', 'name': 'Check Point Software Technologies', 'url': 'https://www.checkpoint.com/'},
     'hasOccupation': {
         '@type': 'Occupation',
         'name': 'DevOps Engineer',
         'occupationLocation': {'@type': 'City', 'name': 'Tel Aviv'},
-        'skills': 'DevOps, AWS, Azure, Kubernetes, Karpenter, K3s, Terraform, Terragrunt, OpenTofu, Crossplane, Argo CD, GitOps, '
-                  'Helm, Docker, CI/CD, GitHub Actions, Actions Runner Controller (ARC), JFrog Artifactory, AWS Secrets Manager, '
-                  'OIDC, IAM, Amazon RDS, Infrastructure as Code, Linux, Bash, Python, observability, Grafana, VictoriaMetrics, '
-                  'OpenTelemetry, FedRAMP compliance, AI agents, Cloudflare, Tailscale, WireGuard, Proxmox, ZFS, '
-                  'on-prem infrastructure, systems integration, virtualization (ESXi), firewalls, networking (Layer 2/3)',
+        'skills': 'Platform engineering, DevOps, AWS, Azure, EKS, Kubernetes, Karpenter, K3s, Terraform, Terragrunt, OpenTofu, '
+                  'Crossplane, Argo CD, GitOps, Helm, Docker, CI/CD, GitHub Actions, Actions Runner Controller (ARC), '
+                  'GitHub Apps, OIDC, IAM, Jira, n8n, Network policy, Incident response, Infrastructure as Code, '
+                  'Linux, Bash, Python, observability, Grafana, VictoriaMetrics, OpenTelemetry, '
+                  'Cloudflare, Tailscale, WireGuard, Proxmox, ZFS, on-prem infrastructure, systems integration, '
+                  'virtualization (ESXi), firewalls, networking (Layer 2/3)',
     },
     'knowsLanguage': ['en', 'he'],
     'alumniOf': [
@@ -110,15 +113,14 @@ PERSON_SCHEMA = {
         'https://en.wikipedia.org/wiki/User:Adirbd',
     ],
     'knowsAbout': [
-        'DevOps', 'Infrastructure', 'Cloud', 'AWS', 'Azure', 'On-premises infrastructure',
-        'Systems integration', 'Virtualization', 'Proxmox', 'ZFS', 'Firewalls', 'Automation',
-        'CI/CD', 'GitHub Actions', 'Actions Runner Controller (ARC)', 'JFrog Artifactory',
-        'GitOps', 'Argo CD', 'Infrastructure as Code', 'Kubernetes', 'Karpenter',
-        'K3s', 'Terraform', 'Terragrunt', 'OpenTofu', 'Crossplane', 'Helm', 'Docker',
-        'AWS Secrets Manager', 'OIDC', 'IAM', 'Amazon RDS', 'Linux', 'Bash', 'Python',
-        'Observability', 'Grafana', 'VictoriaMetrics', 'OpenTelemetry', 'FedRAMP compliance',
-        'AI agents', 'Cloudflare', 'Tailscale', 'WireGuard', 'Home Assistant', 'Networking',
-        'Systems', 'Transportation', 'Urban systems',
+        'Platform engineering', 'DevOps', 'Infrastructure', 'Cloud', 'AWS', 'Azure',
+        'On-premises infrastructure', 'Systems integration', 'Virtualization', 'Proxmox', 'ZFS',
+        'Firewalls', 'Automation', 'CI/CD', 'GitHub Actions', 'Actions Runner Controller (ARC)',
+        'GitHub Apps', 'Jira', 'n8n', 'Network policy', 'Incident response', 'GitOps', 'Argo CD',
+        'Infrastructure as Code', 'Kubernetes', 'EKS', 'Karpenter', 'K3s', 'Terraform', 'Terragrunt',
+        'OpenTofu', 'Crossplane', 'Helm', 'Docker', 'OIDC', 'IAM', 'Linux', 'Bash', 'Python',
+        'Observability', 'Grafana', 'VictoriaMetrics', 'OpenTelemetry', 'Cloudflare', 'Tailscale',
+        'WireGuard', 'Home Assistant', 'Networking', 'Systems', 'Transportation', 'Urban systems',
     ],
 }
 
@@ -152,14 +154,14 @@ SOCIALS = [
 PAGES = {
     'index.html': {
         'lang': 'en', 'dir': 'ltr', 'home': '/', 'active': '/', 'page_type': 'ProfilePage', 'switch': '/he/', 'switch_from': 'EN', 'switch_to': 'HE',
-        'title': 'Adir Ben David | Work, journeys & in between',
-        'description': 'Explore my work in DevOps and infrastructure, the things I build, the cities and systems I care about, my journeys, and easy ways to get in touch.',
+        'title': 'Adir Ben David | Platform & Infrastructure Engineer',
+        'description': 'Platform and infrastructure engineer focused on cloud and Kubernetes platforms, developer and workflow automation, and operational safety and reliability.',
         'slug': '', 'en_href': f'{SITE_URL}/', 'he_href': '/he/', 'x_default': f'{SITE_URL}/', 'locale': 'en_US', 'locale_alt': 'he_IL'
     },
     'work.html': {
         'lang': 'en', 'dir': 'ltr', 'home': '/', 'active': 'work.html', 'switch': '/he/work.html', 'switch_from': 'EN', 'switch_to': 'HE',
         'title': 'Work | Adir Ben David',
-        'description': "Adir Ben David's DevOps work at Check Point: AWS and Azure infrastructure, Kubernetes cluster provisioning and operations, CI/CD, observability, and FedRAMP infrastructure.",
+        'description': 'Experience across cloud and Kubernetes platforms, developer and workflow automation, operational safety, past infrastructure team leadership, and networking.',
         'slug': 'work.html', 'en_href': f'{SITE_URL}/work.html', 'he_href': '/he/work.html', 'x_default': f'{SITE_URL}/work.html', 'locale': 'en_US', 'locale_alt': 'he_IL'
     },
     'now.html': {
@@ -188,14 +190,14 @@ PAGES = {
     },
     'he/index.html': {
         'lang': 'he', 'dir': 'rtl', 'home': '/he/', 'active': '/he/', 'page_type': 'ProfilePage', 'switch': '/', 'switch_from': 'HE', 'switch_to': 'EN',
-        'title': 'אדיר בן דוד | עבודה, מסעות ומה שביניהם',
-        'description': 'העבודה שלי ב־DevOps ובתשתיות, הדברים שאני בונה, הערים והמערכות שמעניינות אותי, המסעות שלי, ודרכים קלות ליצור קשר.',
+        'title': 'אדיר בן דוד | הנדסת פלטפורמה ותשתיות',
+        'description': 'מהנדס פלטפורמה ותשתיות המתמקד בפלטפורמות ענן ו־Kubernetes, אוטומציית פיתוח ותהליכי עבודה, ובטיחות תפעולית ואמינות.',
         'slug': 'he/', 'en_href': '/', 'he_href': f'{SITE_URL}/he/', 'x_default': '/', 'locale': 'he_IL', 'locale_alt': 'en_US'
     },
     'he/work.html': {
         'lang': 'he', 'dir': 'rtl', 'home': '/he/', 'active': '/he/work.html', 'switch': '/work.html', 'switch_from': 'HE', 'switch_to': 'EN',
         'title': 'עבודה | אדיר בן דוד',
-        'description': 'העבודה של אדיר בן דוד ב־DevOps ב־Check Point: תשתיות AWS ו־Azure, הקמה ותפעול של Kubernetes, תהליכי CI/CD, ניטור ותשתיות FedRAMP.',
+        'description': 'ניסיון בפלטפורמות ענן ו־Kubernetes, אוטומציית פיתוח ותהליכי עבודה, בטיחות תפעולית, הובלת צוות תשתיות בעבר והנדסת רשתות.',
         'slug': 'he/work.html', 'en_href': '/work.html', 'he_href': f'{SITE_URL}/he/work.html', 'x_default': f'{SITE_URL}/work.html', 'locale': 'he_IL', 'locale_alt': 'en_US'
     },
     'he/now.html': {
@@ -1035,15 +1037,15 @@ def render_llms_txt() -> str:
     )
     return f"""# Adir Ben David (אדיר בן דוד · adirbd)
 
-> DevOps engineer by profession, systems thinker by nature. Based in Tel Aviv. Over a decade of hands-on infrastructure experience spanning physical Layer 2/3 networks, firewalls, and leading an on-prem systems/virtualization team to cloud infrastructure, Kubernetes, GitOps, and observability at Check Point Software Technologies.
+> Platform and infrastructure engineer (DevOps Engineer at Check Point Software Technologies, Tel Aviv) who builds systems that make engineering operations safer, more repeatable, and easier to run. Over a decade of experience from Layer 2/3 networking and leading a six-person pre-release validation infrastructure team to cloud platforms, Kubernetes, developer and workflow automation, and operational safety.
 
 {PERSON_SCHEMA['description']}
 
 Career timeline:
-- **DevOps Engineer · Check Point Software Technologies** (Oct 2024 – Present · Tel Aviv): Cloud infrastructure on AWS (primary) and Azure as code using Terraform, Terragrunt, and Crossplane; Kubernetes cluster operations across staging and production with Karpenter, Helm, Argo CD, and self-hosted GitHub Actions runners (ARC); CI/CD pipelines, artifact flows (JFrog), and secret/identity management as code (AWS Secrets Manager, least-privilege IAM, OIDC); observability with Grafana, VictoriaMetrics, and OpenTelemetry; production on-call, incident response, and zero-downtime operations (such as RDS blue/green upgrades); AI-agent-assisted infrastructure changes and diagnostics with plan-and-review workflows; operating and maintaining infrastructure in a FedRAMP-compliant environment.
-- **COST Team Leader · Check Point Software Technologies** (Jul 2021 – Oct 2024 · Tel Aviv): Led a 6-person infrastructure and integration team operating 100+ servers, routers, switches, ESXi hosts, and firewalls in complex customer-like production validation environments.
+- **DevOps Engineer · Check Point Software Technologies** (Oct 2024 – Present · Tel Aviv): Builds and operates AWS and Azure infrastructure and Kubernetes clusters as code (Terraform, Terragrunt, Crossplane, Karpenter, Helm, Argo CD, ARC); designs internal developer and workflow automation turning manual access, onboarding, and support processes into auditable, least-privilege workflows using GitHub Actions, OIDC, Jira, and n8n; hardens Kubernetes services with network policies, traffic visibility, automated checks, and review-gated upgrades; maintains observability with Grafana, VictoriaMetrics, and OpenTelemetry; handles on-call, incident response, and controlled upgrades (such as RDS blue/green upgrades); works within a FedRAMP-compliant environment alongside R&D and Security.
+- **Infrastructure & Validation Team Leader (COST) · Check Point Software Technologies** (Jul 2021 – Oct 2024 · Tel Aviv): Led a 6-person team owning pre-release validation environments mirroring real customer deployments across 100+ servers, routers, switches, ESXi hosts, and firewalls.
 - **COST QA Engineer · Check Point Software Technologies** (Dec 2019 – Jul 2021 · Tel Aviv): Built physical and virtual enterprise environments end to end (servers, ESXi, networking, security stacks) and developed automation with Python, Jenkins, and Docker.
-- **Networking Engineer, Tier 2 (Strategic Business) · Bezeq** (May 2017 – Dec 2019): Configured and troubleshot multi-vendor Layer 2/3 networks (Cisco, Juniper, Check Point, Fortigate, Aruba) for telecom, finance, defense, and enterprise customers.
+- **Networking Engineer, Tier 2 (Strategic Business) · Bezeq** (May 2017 – Dec 2019): Configured and troubleshot multi-vendor Layer 2/3 routers, switches, and firewalls (Cisco, Juniper, Check Point, Fortigate, and others) for telecom, banking, government, and enterprise customers.
 - **Communication Network Technician · IDF (Tikshuv)** (Jan 2014 – Jan 2017): Managed operational Layer 2/3 networks and field troubleshooting.
 
 Technical skills and domains: {skills}.
@@ -1054,17 +1056,17 @@ Contact email: adirbd@me.com
 
 ## Core Pages
 
-- [Home]({SITE_URL}/): Overview of who I am, how I think about infrastructure, transportation, cities, and public economics.
-- [Work & Experience]({SITE_URL}/work.html): Full career timeline (2014–Present), DevOps and infrastructure leadership at Check Point, networking at Bezeq, certifications, and core technical stack.
-- [Personal 3-Site Infrastructure Case Study]({SITE_URL}/homelab.html): Interactive architecture and disaster-recovery walkthrough of the multi-site infrastructure I run across two homes (Tel Aviv & Rehovot) and Oracle Cloud using Proxmox, K3s, OpenTofu, Argo CD, Cloudflare Access/Tunnel, Tailscale, WireGuard, VictoriaMetrics, and Grafana.
+- [Home]({SITE_URL}/): Platform and infrastructure positioning, focus areas (cloud & Kubernetes, developer & workflow automation, operational safety), and interests outside engineering.
+- [Work & Experience]({SITE_URL}/work.html): Full career timeline (2014–Present), DevOps and platform engineering at Check Point, past infrastructure team leadership, networking at Bezeq, grouped core stack, and certifications.
+- [Personal 3-Site Infrastructure Case Study]({SITE_URL}/homelab.html): Interactive architecture and recovery walkthrough of a personal, family-used environment running across two homes (Tel Aviv & Rehovot) and Oracle Cloud using Proxmox, K3s, OpenTofu, Argo CD, Cloudflare Access/Tunnel, Tailscale, WireGuard, VictoriaMetrics, and Grafana.
 - [Now]({SITE_URL}/now.html): What I am building and exploring right now — AI agents and automation, smart-home engineering with Home Assistant, specialty coffee, and urban transit & public economics.
 - [Journeys]({SITE_URL}/journeys.html): Travel photo and video stories (Japan by rail, snowboarding in the Alps, Thailand north to south).
 - [Connect]({SITE_URL}/connect.html): Direct links to reach me via LinkedIn, GitHub, email, and social platforms.
 
 ## Hebrew Pages (עברית)
 
-- [בית — אדיר בן דוד]({SITE_URL}/he/): עמוד הבית בעברית — על העבודה בתשתיות וב־DevOps, תחבורה, ערים וכלכלה ציבורית.
-- [עבודה וניסיון מקצועי]({SITE_URL}/he/work.html): ניסיון תעסוקתי מלא (2014–היום) ב־Check Point, בזק וחיל התקשוב, הסמכות ותחומי ליבה.
+- [בית — אדיר בן דוד]({SITE_URL}/he/): עמוד הבית בעברית — הנדסת פלטפורמה ותשתיות, תחומי התמקדות, תחבורה, ערים וכלכלה ציבורית.
+- [עבודה וניסיון מקצועי]({SITE_URL}/he/work.html): ניסיון תעסוקתי מלא (2014–היום) בפלטפורמות ענן ו־Kubernetes, אוטומציה, הובלת צוות ורשתות.
 - [תשתית אישית בשלושה אתרים]({SITE_URL}/he/homelab.html): ארכיטקטורה ושחזור מקוד של תשתית ביתית בשני בתים ובענן Oracle Cloud.
 - [עכשיו]({SITE_URL}/he/now.html): פרויקטים עם סוכני AI, בית חכם, קפה ותחבורה.
 - [מסעות]({SITE_URL}/he/journeys.html): אלבומי מסעות מתאילנד, יפן והאלפים.
